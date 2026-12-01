@@ -2,6 +2,7 @@
 // 作品やリンクを足すときは、このファイルの配列に一件追加するだけでよい。
 // 言語で変わる文は { ja, en } の形で両方書く。
 import type { ImageMetadata } from 'astro';
+import realbookgacha from '../assets/realbookgacha.png';
 import hibizegengaku from '../assets/hibizegengaku.png';
 import micaiahHab from '../assets/micaiah-hab.png';
 import post251 from '../assets/post251.png';
@@ -130,6 +131,16 @@ export const discography: Release[] = [
 export type Work = { title: Text; description: Text; url: string; image: ImageMetadata; tag: string };
 
 export const works: Work[] = [
+  {
+    title: { ja: 'Real Book ガチャ', en: 'Real Book Gacha' },
+    description: {
+      ja: 'ジャムセッションでやる曲をガチャで決める Web アプリ。ホストが引いた曲が全員の画面に出て、曲名・ページ番号・コード譜・音源をまとめて見られる。試運転中。',
+      en: 'A web app that picks the next jam-session tune by gacha. The tune the host draws shows up on everyone’s screen with its title, page number, chord chart and a recording. In trial run. (Japanese)',
+    },
+    url: 'https://realbookgacha.web.app/',
+    image: realbookgacha,
+    tag: 'Web App',
+  },
   {
     title: { ja: '日々是衒学', en: 'Nichinichi Kore Gengaku (日々是衒学)' },
     description: {
