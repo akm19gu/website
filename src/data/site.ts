@@ -132,7 +132,7 @@ export type Work = { title: Text; description: Text; url: string; image: ImageMe
 
 export const works: Work[] = [
   {
-    title: { ja: 'Real Book ガチャ', en: 'Real Book Gacha' },
+    title: { ja: 'The Real Book + Jazz Standard Bible ガチャ', en: 'The Real Book + Jazz Standard Bible Gacha' },
     description: {
       ja: 'ジャムセッションでやる曲をガチャで決める Web アプリ。ホストが引いた曲が全員の画面に出て、曲名・ページ番号・コード譜・音源をまとめて見られる。試運転中。',
       en: 'A web app that picks the next jam-session tune by gacha. The tune the host draws shows up on everyone’s screen with its title, page number, chord chart and a recording. In trial run. (Japanese)',
