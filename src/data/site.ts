@@ -137,7 +137,7 @@ export const works: Work[] = [
       ja: 'ジャムセッションでやる曲をガチャで決める Web アプリ。ホストが引いた曲が全員の画面に出て、曲名・ページ番号・コード譜・音源をまとめて見られる。試運転中。',
       en: 'A web app that picks the next jam-session tune by gacha. The tune the host draws shows up on everyone’s screen with its title, page number, chord chart and a recording. In trial run. (Japanese)',
     },
-    url: 'https://realbookgacha.web.app/',
+    url: 'https://sessiongacha.web.app/',
     image: realbookgacha,
     tag: 'Web App',
   },
